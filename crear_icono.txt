@@ -1,0 +1,20 @@
+INSTRUCCIONES PARA CREAR EL ICONO:
+
+Opción 1 - Usar Visual Studio:
+1. Click derecho en el proyecto → Agregar → Nuevo elemento
+2. Buscar "Icon File" o crear un archivo .ico
+3. Nombrarlo "app.ico"
+4. Diseñar el icono con las iniciales "MS" o un símbolo de red
+
+Opción 2 - Usar herramienta online:
+1. Visitar: https://www.icoconverter.com/
+2. Crear un icono 256x256 con texto "MS" o símbolo de red
+3. Descargar como .ico
+4. Guardarlo como "app.ico" en la raíz del proyecto
+
+Opción 3 - Copiar icono existente:
+1. Buscar cualquier .ico en tu sistema
+2. Copiarlo como "app.ico" en la raíz del proyecto
+
+El archivo .ico debe estar en: C:\Users\Administrador\source\repos\MonitorSur\app.ico
+
