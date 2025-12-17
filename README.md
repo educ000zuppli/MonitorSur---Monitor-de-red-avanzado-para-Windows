@@ -5,6 +5,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 MonitorSur es una herramienta profesional de monitoreo de red para Windows que te permite visualizar en tiempo real todos los procesos activos, sus conexiones de red, y gestionar el firewall de forma intuitiva. Diseñado con una interfaz moderna y oscura, proporciona información detallada sobre la actividad de red de tu sistema.
+En solo 72kb
 
 ## ✨ Características Principales
 
@@ -101,7 +102,8 @@ MonitorSur es una herramienta profesional de monitoreo de red para Windows que t
 
 ## 📸 Capturas de Pantalla
 
-*(Agrega capturas de pantalla aquí)*
+<img width="1632" height="938" alt="image" src="https://github.com/user-attachments/assets/b69563e6-a475-40ec-80aa-bcb796f10e58" />
+
 
 ## 🔒 Seguridad y Privacidad
 
